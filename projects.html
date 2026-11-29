@@ -8,23 +8,32 @@
 </head>
 <body>
     <h1 id="main-header">Our Services</h1>
-    
+
     <div class="content-box">
-        <nav>
-            <a href="index.html" style="color: #D6FA6B;">Home</a> | 
-            <a href="projects.html" style="color: #D6FA6B;">Our Services</a> | 
-            <a href="about.html" style="color: #D6FA6B;">About Us</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" aria-label="Main navigation">
+            <a href="index.html" style="color: #1F4D00;">Home</a> |
+            <a href="projects.html" style="color: #1F4D00;">Our Services</a> |
+            <a href="about.html" style="color: #1F4D00;">About Us</a>
         </nav>
     </div>
 
     <div class="content-box">
         <h2>What Do You Need Moved?</h2>
+        <div class="filter-controls" role="group" aria-label="Filter services">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Services</button>
+            <button type="button" class="filter-btn" data-filter="junk" aria-pressed="false">Junk &amp; Cleanouts</button>
+            <button type="button" class="filter-btn" data-filter="moving" aria-pressed="false">Moving &amp; Delivery</button>
+            <button type="button" class="filter-btn" data-filter="specialty" aria-pressed="false">Specialty Services</button>
+        </div>
         <ul>
-            <li><strong>Junk & Cleanouts:</strong> Household junk, garage cleanouts, and construction debris.</li>
-            <li><strong>Moving & Delivery:</strong> Furniture pickup, marketplace purchases, and local professional movers.</li>
-            <li><strong>Specialty Services:</strong> On-demand tow trucks, mobile car washes, and handyman services.</li>
+            <li class="project-item" data-category="junk"><strong>Junk &amp; Cleanouts:</strong> Household junk, garage cleanouts, and construction debris.</li>
+            <li class="project-item" data-category="moving"><strong>Moving &amp; Delivery:</strong> Furniture pickup, marketplace purchases, and local professional movers.</li>
+            <li class="project-item" data-category="specialty"><strong>Specialty Services:</strong> On-demand tow trucks, mobile car washes, and handyman services.</li>
         </ul>
         <img src="global haulway logo.jpg" alt="Global Haulway Services">
     </div>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
