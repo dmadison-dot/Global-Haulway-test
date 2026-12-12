@@ -256,3 +256,13 @@ form legend {
         font-size: 1rem;
     }
 }
+.contact-form fieldset legend {
+    display: block;
+    float: left;
+    width: 100%;
+    background-color: #141414;
+    color: #D6FA6B;
+    padding: 8px 12px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
