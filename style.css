@@ -222,3 +222,37 @@ img {
     color: #D6FA6B;
     font-weight: 700;
 }
+/* --- ACCESSIBILITY & LANDMARK FIXES --- */
+footer {
+    background-color: #1F4D00;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+    margin-top: 32px;
+}
+
+footer p {
+    margin: 0;
+}
+
+form fieldset {
+    margin-top: 24px;
+    padding-top: 24px;
+}
+
+form legend {
+    background-color: #141414;
+    color: #D6FA6B;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+    #site-nav {
+        font-size: 0;
+    }
+
+    #site-nav a {
+        font-size: 1rem;
+    }
+}
