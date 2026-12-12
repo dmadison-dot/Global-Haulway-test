@@ -26,30 +26,44 @@
     <main>
     <div class="content-box">
         <h2>What Do You Need Moved?</h2>
+
         <section aria-label="Services">
-        <div class="filter-controls" role="group" aria-label="Filter services">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Services</button>
-            <button type="button" class="filter-btn" data-filter="junk" aria-pressed="false">Junk Removal</button>
-            <button type="button" class="filter-btn" data-filter="moving" aria-pressed="false">Moving</button>
-            <button type="button" class="filter-btn" data-filter="towing" aria-pressed="false">Towing</button>
+        <div class="filter-group" role="group" aria-label="Filter services">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Services</button>
+            <button type="button" class="filter-btn" data-filter="junk" aria-pressed="false">Junk &amp; Cleanouts</button>
+            <button type="button" class="filter-btn" data-filter="moving" aria-pressed="false">Moving &amp; Delivery</button>
+            <button type="button" class="filter-btn" data-filter="specialty" aria-pressed="false">Specialty Services</button>
         </div>
-        <p id="filter-status" class="visually-hidden" role="status" aria-live="polite">Showing 3 services.</p>
-        <ul class="services-list" id="services-list">
-            <li class="service-item" data-category="junk">
-                <strong>Junk Removal</strong>
-                <span>Full-service junk hauling for homes and businesses, with eco-friendly disposal.</span>
+
+        <ul class="project-list">
+            <li class="project-item" data-category="junk">
+                <strong>Residential Junk Removal</strong>
+                <span>Fast, eco-friendly removal of furniture, appliances, and household clutter.</span>
             </li>
-            <li class="service-item" data-category="moving">
-                <strong>Professional Moving</strong>
-                <span>Experienced crews for apartments, homes, and offices across the Atlanta metro area.</span>
+            <li class="project-item" data-category="junk">
+                <strong>Property Cleanouts</strong>
+                <span>Complete cleanouts for evictions, estates, and foreclosures.</span>
             </li>
-            <li class="service-item" data-category="towing">
+            <li class="project-item" data-category="moving">
+                <strong>Local Moving &amp; Delivery</strong>
+                <span>Careful transport of single items or entire apartments across the metro area.</span>
+            </li>
+            <li class="project-item" data-category="moving">
+                <strong>Heavy Item Moving</strong>
+                <span>Safe handling for pianos, safes, and oversized furniture.</span>
+            </li>
+            <li class="project-item" data-category="specialty">
                 <strong>Towing &amp; Roadside Assistance</strong>
                 <span>Reliable local towing and emergency roadside help when you need it most.</span>
             </li>
+            <li class="project-item" data-category="specialty">
+                <strong>Commercial Hauling</strong>
+                <span>Scheduled hauling and debris removal for businesses and job sites.</span>
+            </li>
         </ul>
         </section>
-        <img src="global-haulway-logo.jpg" alt="Global Haulway company logo with a truck" width="600" height="400">
+
+        <img src="global-haulway-logo.jpg" alt="Global Haulway Services">
     </div>
     </main>
 
@@ -57,6 +71,6 @@
         <p>© 2026 Global Haulway — Atlanta, GA</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
