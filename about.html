@@ -4,70 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Demon Madison | About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
     <h1 id="main-header">About Global Haulway</h1>
 
     <div class="content-box">
         <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav id="site-nav" aria-label="Main navigation">
-            <a href="index.html" style="color: #1F4D00;">Home</a> |
-            <a href="projects.html" style="color: #1F4D00;">Our Services</a> |
-            <a href="about.html" style="color: #1F4D00;">About Us</a>
+            <a href="index.html">Home</a> |
+            <a href="projects.html">Our Services</a> |
+            <a href="about.html">About Us</a>
         </nav>
     </div>
+    </header>
 
+    <main>
     <div class="content-box">
+        <section aria-label="About Global Haulway">
         <h2>Built for the People Doing the Work</h2>
-        <p>Global Haulway was created to put an end to predatory middleman fees in the hauling industry. We operate a digital marketplace with transparent pricing and zero hidden markups.</p>
+        <p>Global Haulway was created to put an end to predatory middleman fees in the hauling industry. We operate a digital marketplace that connects customers directly with verified local truck owners, movers, and haulers in the Atlanta area.</p>
+        <p>By removing the broker and using upfront, fixed pricing, customers get a fair price and the professionals doing the work keep more of what they earn. Every pro on the platform is verified, rated by real customers, and paid quickly.</p>
+        </section>
 
-        <!-- Rubric Requirement: Accessible Form -->
-        <form action="#" method="POST" class="contact-form" id="contact-form" novalidate>
+        <section aria-label="Contact">
+        <form id="contact-form" novalidate>
             <fieldset>
                 <legend>Contact Us</legend>
 
-                <div class="form-group">
-                    <label for="fullName">Full Name:</label>
-                    <input type="text" id="fullName" name="fullName" required aria-required="true" aria-describedby="fullName-error">
-                    <span id="fullName-error" class="error-text" role="alert"></span>
-                </div>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" aria-describedby="name-error" required>
+                <span class="error" id="name-error" role="alert"></span>
 
-                <div class="form-group">
-                    <label for="emailAddr">Email Address:</label>
-                    <input type="email" id="emailAddr" name="emailAddr" required aria-required="true" aria-describedby="emailAddr-error">
-                    <span id="emailAddr-error" class="error-text" role="alert"></span>
-                </div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" required>
+                <span class="error" id="email-error" role="alert"></span>
 
-                <div class="form-group">
-                    <label for="phoneNumber">Phone Number:</label>
-                    <input type="tel" id="phoneNumber" name="phoneNumber" required aria-required="true" aria-describedby="phoneNumber-error">
-                    <span id="phoneNumber-error" class="error-text" role="alert"></span>
-                </div>
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(404) 555-0123" aria-describedby="phone-error" required>
+                <span class="error" id="phone-error" role="alert"></span>
 
-                <div class="form-group">
-                    <label for="serviceNeeded">Service Needed:</label>
-                    <select id="serviceNeeded" name="serviceNeeded" required aria-required="true" aria-describedby="serviceNeeded-error">
-                        <option value="">Choose a service</option>
-                        <option value="junk-removal">Junk Removal</option>
-                        <option value="tow-trucks">Tow Trucks</option>
-                        <option value="professional-movers">Professional Movers</option>
-                    </select>
-                    <span id="serviceNeeded-error" class="error-text" role="alert"></span>
-                </div>
+                <label for="service">Service Needed</label>
+                <select id="service" name="service" aria-describedby="service-error" required>
+                    <option value="">Select a service</option>
+                    <option value="junk">Junk Removal</option>
+                    <option value="moving">Moving</option>
+                    <option value="towing">Towing</option>
+                </select>
+                <span class="error" id="service-error" role="alert"></span>
 
-                <div class="form-group">
-                    <label for="messageText">Message:</label>
-                    <textarea id="messageText" name="messageText" rows="4" required aria-required="true" aria-describedby="messageText-error"></textarea>
-                    <span id="messageText-error" class="error-text" role="alert"></span>
-                </div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us what you need moved..." aria-describedby="message-error" required></textarea>
+                <span class="error" id="message-error" role="alert"></span>
 
-                <p id="form-success" class="success-text" role="status" aria-live="polite"></p>
-                <button type="submit" class="submit-btn">Send Message</button>
+                <button type="submit">Send Message</button>
+                <p id="form-success" class="success" role="status" aria-live="polite"></p>
             </fieldset>
         </form>
+        </section>
     </div>
+    </main>
 
-    <script src="script.js" defer></script>
+    <footer>
+        <p>© 2026 Global Haulway — Atlanta, GA</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
