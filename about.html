@@ -27,42 +27,55 @@
     <div class="content-box">
         <section aria-label="About Global Haulway">
         <h2>Built for the People Doing the Work</h2>
-        <p>Global Haulway was created to put an end to predatory middleman fees in the hauling industry. We operate a digital marketplace that connects customers directly with verified local truck owners, movers, and haulers in the Atlanta area.</p>
-        <p>By removing the broker and using upfront, fixed pricing, customers get a fair price and the professionals doing the work keep more of what they earn. Every pro on the platform is verified, rated by real customers, and paid quickly.</p>
+        <p>Global Haulway was created to put an end to predatory middleman fees in the hauling industry. We operate a digital marketplace that connects customers directly with local truck owners to ensure the pros keep 100% of their earnings.</p>
+        <p><strong>Email:</strong> hello@globalhaulway.example<br>
+        <strong>Phone:</strong> (404) 555-0147<br>
+        <strong>Service area:</strong> Atlanta, GA and surrounding metro</p>
         </section>
 
         <section aria-label="Contact">
-        <form id="contact-form" novalidate>
+        <form class="contact-form" id="contact-form" novalidate>
             <fieldset>
                 <legend>Contact Us</legend>
 
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" aria-describedby="name-error" required>
-                <span class="error" id="name-error" role="alert"></span>
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" autocomplete="name" required aria-describedby="fullName-error">
+                    <span class="error-text" id="fullName-error" role="alert"></span>
+                </div>
 
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" required>
-                <span class="error" id="email-error" role="alert"></span>
+                <div class="form-group">
+                    <label for="emailAddr">Email Address</label>
+                    <input type="email" id="emailAddr" name="emailAddr" autocomplete="email" required aria-describedby="emailAddr-error">
+                    <span class="error-text" id="emailAddr-error" role="alert"></span>
+                </div>
 
-                <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(404) 555-0123" aria-describedby="phone-error" required>
-                <span class="error" id="phone-error" role="alert"></span>
+                <div class="form-group">
+                    <label for="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" autocomplete="tel" required aria-describedby="phoneNumber-error">
+                    <span class="error-text" id="phoneNumber-error" role="alert"></span>
+                </div>
 
-                <label for="service">Service Needed</label>
-                <select id="service" name="service" aria-describedby="service-error" required>
-                    <option value="">Select a service</option>
-                    <option value="junk">Junk Removal</option>
-                    <option value="moving">Moving</option>
-                    <option value="towing">Towing</option>
-                </select>
-                <span class="error" id="service-error" role="alert"></span>
+                <div class="form-group">
+                    <label for="serviceNeeded">Service Needed</label>
+                    <select id="serviceNeeded" name="serviceNeeded" required aria-describedby="serviceNeeded-error">
+                        <option value="">Select a service...</option>
+                        <option value="junk">Junk Removal</option>
+                        <option value="moving">Moving &amp; Delivery</option>
+                        <option value="towing">Towing &amp; Roadside Assistance</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="error-text" id="serviceNeeded-error" role="alert"></span>
+                </div>
 
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Tell us what you need moved..." aria-describedby="message-error" required></textarea>
-                <span class="error" id="message-error" role="alert"></span>
+                <div class="form-group">
+                    <label for="messageText">Message</label>
+                    <textarea id="messageText" name="messageText" rows="5" required aria-describedby="messageText-error"></textarea>
+                    <span class="error-text" id="messageText-error" role="alert"></span>
+                </div>
 
-                <button type="submit">Send Message</button>
-                <p id="form-success" class="success" role="status" aria-live="polite"></p>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="form-success" role="status" aria-live="polite"></p>
             </fieldset>
         </form>
         </section>
@@ -73,6 +86,6 @@
         <p>© 2026 Global Haulway — Atlanta, GA</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
